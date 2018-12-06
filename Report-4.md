@@ -4,5 +4,5 @@
 - - | | - bulleta i prepreka
 
 SLEDECI PUT:
-    - Desavanja na collision (izgubljen zivot playera, unistenje prepreka)
-    - Dodati size bulletima i bolje preciznije izracunavanje collisiona
+- Desavanja na collision (izgubljen zivot playera, unistenje prepreka)
+- Dodati size bulletima i bolje preciznije izracunavanje collisiona
